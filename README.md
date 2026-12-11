@@ -1,4 +1,4 @@
-# Lexora-Style Solana Due Diligence Agent
+# VeriGecko — Verifiable Solana Due Diligence Agent
 
 > **Data by CoinGecko API** | Hackathon Long Tail (CoinGecko API x Superteam Solana)
 
